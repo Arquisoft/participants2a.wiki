@@ -6,5 +6,5 @@
 
 # Decisiones tomadas
 * Lectura de la especificación del trabajo
-* Acuerdo de las parte a implementar
+* Acuerdo de las partes a implementar
 * 
